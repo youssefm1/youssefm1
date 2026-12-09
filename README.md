@@ -1,52 +1,86 @@
-Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="30px" /> My name is Youssef!
-=================================================================================================================================
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Youssef M. Backend engineer working in Go, .NET and AWS. Now building GRID:LOCK." />
+</p>
 
-## Backend Dev
+I'm a project software engineer at **Lutron Electronics**, where I build APIs with Go, .NET and AWS. Most of that is concurrent backend work: services that take a lot of requests at once and have to fail in a controlled way when something under them breaks.
 
-Project software engineer at Lutron Electronics, specializing in API development using GoLang, .NET and AWS services. Love optimizing performance for high-concurrent user environments, with a genuine passion for crafting innovative solutions.
+Based in the US.
 
-* 🌍  I'm based in the US
-* ✉️  You can contact me at [usef14uk@gmail.com](mailto:usef14uk@gmail.com)
-* 🚀  I'm currently working on GRID:LOCK - Static tetris-like game aimed at audiobook listeners!
-* 🧠  I'm currently learning SwiftUI, React, and more
-* 📖  I'm currently reading The Fellowship of the Ring by J.R.R. Tolkien, and I just finished Paradiso 17 by Hannah Lilith Assadi
+### Now
 
----
+|   |   |
+|---|---|
+| **Building** | GRID:LOCK, a static Tetris-like game made for audiobook listeners |
+| **Learning** | SwiftUI, React |
+| **Reading**  | *All Systems Red* by Martha Wells |
 
-### Skills
-
-<table>
-  <tr>
-    <td><a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored-dark.svg" alt="AWS" width="36" height="36" /></a></td>
-    <td><a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" alt="C#" width="36" height="36" /></a></td>
-    <td><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" width="36" height="36" /></a></td>
-    <td><a href="https://go.dev/doc/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/go-colored.svg" alt="Go" width="36" height="36" /></a></td>
-    <td><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" width="36" height="36" /></a></td>
-    <td><a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/swift-colored.svg" alt="Swift" width="36" height="36" /></a></td>
-    <td><a href="https://developer.apple.com/xcode/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/xcode-colored.svg" alt="XCode" width="36" height="36" /></a></td>
-    <td><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" width="36" height="36" /></a></td>
-    <td><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="NodeJS" width="36" height="36" /></a></td>
-    <td><a href="https://graphql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/graphql-colored.svg" alt="GraphQL" width="36" height="36" /></a></td>
-  </tr>
-  <tr>
-    <td><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" alt="MongoDB" width="36" height="36" /></a></td>
-    <td><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" width="36" height="36" /></a></td>
-    <td><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" alt="PostgreSQL" width="36" height="36" /></a></td>
-    <td><a href="https://www.heroku.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/heroku-colored.svg" alt="Heroku" width="36" height="36" /></a></td>
-    <td><a href="https://portal.azure.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/azure-colored.svg" alt="Microsoft Azure" width="36" height="36" /></a></td>
-    <td><a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" alt="Google Cloud" width="36" height="36" /></a></td>
-    <td><a href="https://www.raspberrypi.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/raspberrypi-colored.svg" alt="Raspberry Pi" width="36" height="36" /></a></td>
-    <td><a href="https://dotnet.microsoft.com/en-us/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dot-net-colored.svg" alt=".NET" width="36" height="36" /></a></td>
-  </tr>
-</table>
-
----
-
-### Socials
+### Projects
 
 <table>
   <tr>
-    <td><a href="https://www.github.com/youssefm1" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" /></a></td>
-    <td><a href="https://www.linkedin.com/in/youssef-maksoud" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" /></a></td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/youssefm1/rollguard">rollguard</a></h4>
+      <p>Progressive config rollout with SLO-based auto-rollback. Pushes a config to cells in waves (1% → 10% → 50% → 100%) and rolls everything back as soon as a wave looks worse than the rest of the fleet.</p>
+      <p>Built around the failure path: rollback still finishes if the caller's context is cancelled, retries cells that fail to revert, and reports the ones it couldn't. Tests inject apply failures and run under the race detector.</p>
+      <code>Go</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/youssefm1/tenantaudit">tenantaudit</a></h4>
+      <p>CLI that reads every IAM role in an account and tells you which ones can reach a multi-tenant DynamoDB table without being scoped to their own tenant's keys.</p>
+      <code>Go</code> <code>AWS</code>
+    </td>
   </tr>
 </table>
+
+### Stack
+
+```text
+languages   Go · C# / .NET · Python · Swift · Node.js
+cloud       AWS · Azure · Google Cloud · Heroku
+data        PostgreSQL · MySQL · MongoDB · GraphQL
+tools       Git · Xcode · VS Code · Raspberry Pi
+```
+
+### Bookshelf
+
+Five-star reads: *The Will to Change* (bell hooks) · *Flowers for Algernon* (Daniel Keyes) · *Kafka on the Shore* (Haruki Murakami) · *Endurance* (Alfred Lansing) · *Small Things Like These* (Claire Keegan) · *Say Nothing* (Patrick Radden Keefe) · *I Who Have Never Known Men* (Jacqueline Harpman) · *Broken Country* (Clare Leslie Hall) · *We Are All Guilty Here* (Karin Slaughter) · *Going Solo* (Roald Dahl) · *The Silent Patient* (Alex Michaelides) · *James* (Percival Everett) · *Project Hail Mary* (Andy Weir)
+
+<details>
+<summary>All 28 books, newest first</summary>
+
+| Title | Author | Rating | Finished |
+|---|---|---|---|
+| *Klara and the Sun* | Kazuo Ishiguro | ★★☆☆☆ | Sep 2026 |
+| *The Will to Change* | bell hooks | ★★★★★ | Sep 2026 |
+| *None of This Is True* | Lisa Jewell | ★★★★☆ | Aug 2026 |
+| *The Long Walk* | Richard Bachman | ★★☆☆☆ | Jul 2026 |
+| *Animal Farm* | George Orwell | ★★★☆☆ | Jun 2026 |
+| *Paradiso 17* | Hannah Lillith Assadi | ★★★☆☆ | Apr 2026 |
+| *The Hobbit, Part One* | J.R.R. Tolkien | ★★★☆☆ | Mar 2026 |
+| *Flowers for Algernon* | Daniel Keyes | ★★★★★ | Feb 2026 |
+| *Kafka on the Shore* | Haruki Murakami | ★★★★★ | Feb 2026 |
+| *Endurance: Shackleton's Incredible Voyage* | Alfred Lansing | ★★★★★ | Jan 2026 |
+| *Small Things Like These* | Claire Keegan | ★★★★★ | Dec 2025 |
+| *The Housemaid* | Freida McFadden | ★★★☆☆ | Dec 2025 |
+| *Say Nothing* | Patrick Radden Keefe | ★★★★★ | Nov 2025 |
+| *I Who Have Never Known Men* | Jacqueline Harpman | ★★★★★ | Nov 2025 |
+| *A Simple Plan* | Scott B. Smith | ★★★☆☆ | Oct 2025 |
+| *Broken Country* | Clare Leslie Hall | ★★★★★ | Oct 2025 |
+| *We Are All Guilty Here* | Karin Slaughter | ★★★★★ | Oct 2025 |
+| *The Troop* | Nick Cutter | ★★★☆☆ | Sep 2025 |
+| *Going Solo* | Roald Dahl | ★★★★★ | Aug 2025 |
+| *Martyr!* | Kaveh Akbar | ★★★★☆ | Aug 2025 |
+| *The Silent Patient* | Alex Michaelides | ★★★★★ | Aug 2025 |
+| *Cleopatra and Frankenstein* | Coco Mellors | ★★★☆☆ | Aug 2025 |
+| *James* | Percival Everett | ★★★★★ | Jul 2025 |
+| *Remarkably Bright Creatures* | Shelby Van Pelt | ★★★★☆ | Jul 2025 |
+| *Here One Moment* | Liane Moriarty | ★★★★☆ | Jun 2025 |
+| *Dark Matter* | Blake Crouch | ★★★☆☆ | Jun 2025 |
+| *Project Hail Mary* | Andy Weir | ★★★★★ | May 2025 |
+| *A Short Stay in Hell* | Steven L. Peck | ★★★★☆ |  |
+
+</details>
+
+### Contact
+
+[usef14uk@gmail.com](mailto:usef14uk@gmail.com) · [LinkedIn](https://www.linkedin.com/in/youssef-maksoud)
