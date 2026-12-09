@@ -33,7 +33,7 @@ I'm a project software engineer at **Lutron Electronics**, where I build high-co
 </table>
 
 <p align="center">
-  <img src="assets/stack.svg?v=2" width="100%" alt="Stack. Languages: Go, C# / .NET, Python, Swift, Node.js. Cloud: AWS, Azure, Google Cloud, Heroku. Data: PostgreSQL, MySQL, MongoDB, GraphQL." />
+  <img src="assets/stack-card.svg" width="100%" alt="Stack. Languages: Go, C# / .NET, Python, Swift, Node.js. Cloud: AWS, Azure, Google Cloud, Heroku. Data: PostgreSQL, MySQL, MongoDB, GraphQL." />
 </p>
 
 ### Contact
