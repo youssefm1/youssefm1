@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 248" role="img" aria-labelledby="t d">
+<title id="t">Now</title>
+<desc id="d">Building: GRID:LOCK, live on the App Store, still tinkering for fun. Learning: SwiftUI, React. Reading: All Systems Red by Martha Wells. Just read: Klara and the Sun, The Will to Change, None of This Is True.</desc>
+<defs>
+<pattern id="g" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#1c2238" stroke-width="1"/></pattern>
+<linearGradient id="gm" x1="0" x2="1" y1="0" y2="0"><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".9"/></linearGradient>
+<mask id="m"><rect width="840" height="248" fill="url(#gm)"/></mask>
+<clipPath id="card"><rect width="840" height="248" rx="14"/></clipPath>
+</defs>
+<style>text{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}.pulse{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{50%{opacity:.25}}@media (prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+<g clip-path="url(#card)">
+<rect width="840" height="248" fill="#0c0f1a"/>
+<rect width="840" height="248" fill="url(#g)" mask="url(#m)"/>
+<text x="36" y="46" font-size="15" fill="#7c86a8"><tspan fill="#7ee0c3">~</tspan> $ now</text>
+<rect class="pulse" x="36" y="79" width="14" height="14" rx="3.5" fill="#7ee0c3"/><text x="64" y="92" font-size="15" fill="#7ee0c3">building</text><text x="186" y="92" font-size="16" xml:space="preserve"><tspan fill="#7ee0c3" font-weight="700">GRID:LOCK</tspan><tspan fill="#aab3cf">  live on the App Store, still tinkering for fun</tspan></text>
+<rect x="36" y="119" width="14" height="14" rx="3.5" fill="#6ea8ff"/><text x="64" y="132" font-size="15" fill="#6ea8ff">learning</text><text x="186" y="132" font-size="16" xml:space="preserve"><tspan fill="#eef1f8">SwiftUI</tspan><tspan fill="#4a5375"> · </tspan><tspan fill="#eef1f8">React</tspan></text>
+<rect x="36" y="159" width="14" height="14" rx="3.5" fill="#f2b866"/><text x="64" y="172" font-size="15" fill="#f2b866">reading</text><text x="186" y="172" font-size="16" xml:space="preserve"><tspan fill="#eef1f8">All Systems Red</tspan><tspan fill="#7c86a8">  Martha Wells</tspan></text>
+<rect x="36" y="199" width="14" height="14" rx="3.5" fill="#e87aa4"/><text x="64" y="212" font-size="15" fill="#e87aa4">just read</text><text x="186" y="212" font-size="16" xml:space="preserve"><tspan fill="#eef1f8">Klara and the Sun</tspan><tspan fill="#4a5375"> · </tspan><tspan fill="#eef1f8">The Will to Change</tspan><tspan fill="#4a5375"> · </tspan><tspan fill="#eef1f8">None of This Is True</tspan></text>
+
+</g>
+</svg>

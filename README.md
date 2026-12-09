@@ -1,23 +1,23 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Youssef M. Backend engineer working in Go, .NET and AWS. Now building GRID:LOCK." />
+  <img src="assets/banner.svg" width="100%" alt="Youssef M. Backend engineer working in Go, .NET and AWS. Made GRID:LOCK, out now on the App Store." />
 </p>
 
-I'm a project software engineer at **Lutron Electronics**, where I build high-concurrency APIs with Go, .NET and AWS.
+I'm a project software engineer at **Lutron Electronics**, where I build high-concurrency APIs with Go, .NET and AWS. Based in the US.
 
-Based in the US.
-
-### Now
-
-|   |   |
-|---|---|
-| **Building** | GRID:LOCK, a static Tetris-like game made for audiobook listeners |
-| **Learning** | SwiftUI, React |
-| **Reading**  | *All Systems Red* by Martha Wells |
-| **Recently read** | *Klara and the Sun*, *The Will to Change*, *None of This Is True* |
+<p align="center">
+  <img src="assets/now.svg" width="100%" alt="Now. Building: GRID:LOCK, live on the App Store, still tinkering for fun. Learning: SwiftUI, React. Reading: All Systems Red by Martha Wells. Just read: Klara and the Sun, The Will to Change, None of This Is True." />
+</p>
 
 ### Projects
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h4><a href="https://apps.apple.com/us/app/grid-lock/id6812903746">GRID:LOCK</a></h4>
+      <p>A static Tetris-like puzzle game made for audiobook listeners. Out now on the <a href="https://apps.apple.com/us/app/grid-lock/id6812903746">App Store</a>, and I'm still adding to it for fun.</p>
+      <code>Swift</code> <code>iOS</code>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/youssefm1/rollguard">rollguard</a></h4>
@@ -32,14 +32,9 @@ Based in the US.
   </tr>
 </table>
 
-### Stack
-
-```text
-languages   Go · C# / .NET · Python · Swift · Node.js
-cloud       AWS · Azure · Google Cloud · Heroku
-data        PostgreSQL · MySQL · MongoDB · GraphQL
-tools       Git · Xcode · VS Code · Raspberry Pi
-```
+<p align="center">
+  <img src="assets/stack.svg" width="100%" alt="Stack. Languages: Go, C# / .NET, Python, Swift, Node.js. Cloud: AWS, Azure, Google Cloud, Heroku. Data: PostgreSQL, MySQL, MongoDB, GraphQL. Tools: Git, Xcode, VS Code, Raspberry Pi." />
+</p>
 
 ### Contact
 
