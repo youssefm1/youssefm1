@@ -2,7 +2,9 @@
   <img src="assets/banner.svg" width="100%" alt="Youssef M. Backend engineer working in Go, .NET and AWS. Made GRID:LOCK, out now on the App Store." />
 </p>
 
-I'm a project software engineer at **Lutron Electronics**, where I build high-concurrency APIs with Go, .NET and AWS. Based in the US.
+I'm a software engineer that builds high-concurrency APIs with Go, .NET and AWS. Four years in, the performance and building things from scratch is the part I like the most.
+
+Outside of work I build whatever comes to mind, mostly tools and games. Some of it ships, like GRID:LOCK, and some of it is just for me. Based in the US.
 
 <p align="center">
   <img src="assets/now.svg" width="100%" alt="Now. Building: GRID:LOCK, live on the App Store, still tinkering for fun. Learning: SwiftUI, React. Reading: All Systems Red by Martha Wells. Just read: Klara and the Sun, The Will to Change, None of This Is True." />
